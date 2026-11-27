@@ -1,4 +1,3 @@
-console.log(variableQueNoExiste);
 const express = require("express");
 const { createService } = require("./taskService");
 function createApp(repository) {
