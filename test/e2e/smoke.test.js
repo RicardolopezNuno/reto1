@@ -9,7 +9,7 @@ test("health y versión", async () => {
   assert.equal(health.status, 200);
   assert.equal((await health.json()).status, "ok");
   const version = await fetch(`${base}/version`);
-  assert.equal(version.status, 999);
+  assert.equal(version.status, 200);
   const data = await version.json();
   if (process.env.EXPECTED_SHA)
     assert.equal(data.sha, process.env.EXPECTED_SHA);
