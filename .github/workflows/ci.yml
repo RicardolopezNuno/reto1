@@ -1,16 +1,8 @@
-name: CI
+jobs:
+  quality:
+    # ... contenido existente de quality ...
 
-on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
-  workflow_dispatch:
-
-permissions:
-  contents: read
-
-integration:
+  integration:
     needs: quality
     runs-on: ubuntu-latest
     timeout-minutes: 20
