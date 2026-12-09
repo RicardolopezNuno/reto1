@@ -1,39 +1,39 @@
-openapi: 3.0.3
+﻿openapi: 3.0.3
 info:
   title: Tasks API CI/CD
   version: 1.0.0
-  description: API educativa para prácticas de automatización.
+  description: API educativa para prÃ¡cticas de automatizaciÃ³n.
 security: []
 servers:
   - url: http://localhost:3000
 paths:
   /health:
     get:
-      operationId: getHealth
+ #       operationId: getHealth
       summary: Salud del proceso
       responses:
         "200": { description: OK }
   /ready:
     get:
-      operationId: getReady
+ #       operationId: getReady
       summary: Disponibilidad del repositorio de datos
       responses:
         "200": { description: OK }
         "503": { description: No disponible }
   /version:
     get:
-      operationId: getVersion
-      summary: Versión desplegada
+ #       operationId: getVersion
+      summary: VersiÃ³n desplegada
       responses:
         "200": { description: OK }
   /tasks:
     get:
-      operationId: listTasks
+ #       operationId: listTasks
       summary: Lista las tareas
       responses:
         "200": { description: Lista de tareas }
     post:
-      operationId: createTask
+ #       operationId: createTask
       summary: Crea una tarea
       requestBody:
         required: true
@@ -46,10 +46,10 @@ paths:
                 title: { type: string }
       responses:
         "201": { description: Tarea creada }
-        "400": { description: Título no válido }
+        "400": { description: TÃ­tulo no vÃ¡lido }
   /tasks/{id}/complete:
     patch:
-      operationId: completeTask
+ #       operationId: completeTask
       summary: Marca tarea como completada
       parameters:
         - in: path
