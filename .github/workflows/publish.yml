@@ -1,4 +1,4 @@
-﻿name: Publicar imagen en GHCR
+name: Publicar imagen en GHCR
 
 on:
   push:
@@ -83,7 +83,7 @@ jobs:
         run: npm run sbom
 
       - name: Guardar SBOM como artefacto
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: sbom-cyclonedx
           path: dist/sbom.cdx.json
