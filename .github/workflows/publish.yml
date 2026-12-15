@@ -1,4 +1,4 @@
-﻿name: Publicar imagen en GHCR
+name: Publicar imagen en GHCR
 
 on:
   push:
@@ -55,7 +55,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Construir y publicar imagen
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           push: true
